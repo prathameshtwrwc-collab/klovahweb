@@ -26,8 +26,8 @@ Checked against `src/pages/*`, `src/components/*`, `src/index.css`, `index.html`
 | Page titles | Complete | `PageShell` sets `Title \| Klovah`; home `Klovah — Ideas, Made Real.` |
 | Meta descriptions | Complete | Per-route descriptions via `PageShell`; base tag in `index.html` |
 | Open Graph / Twitter cards | Missing | No OG/Twitter tags or images — add with final artwork |
-| Canonical URLs | Missing | No canonical tags (SPA + hash URLs) — add on deploy |
-| Sitemap | Missing | No `sitemap.xml` — generate after domain is fixed |
-| Robots | Missing | No `robots.txt` — add with sitemap reference |
+| Canonical URLs | Complete | Per route, `https://www.klovah.in` |
+| Sitemap | Complete | Generated at build |
+| Robots | Complete | Generated at build |
 | 404 behavior | Complete | Branded 404 with `BACK HOME` + `VIEW WORK`, footer hidden |
-| Semantic URLs | Partial | Clean paths, but `HashRouter` yields `/#/works` (required by single-file build) |
+| Semantic URLs | Complete | `BrowserRouter`, one HTML file per route |

@@ -4,7 +4,7 @@ import { SITE } from '../data/site';
 // Legal copy requires professional legal review before production
 export default function PrivacyPage() {
   return (
-    <PageShell title="Privacy Policy" description="Klovah privacy policy.">
+    <PageShell>
       <article className="legal-page">
         <header className="legal-header">
           <span className="legal-meta">PRIVACY POLICY</span>

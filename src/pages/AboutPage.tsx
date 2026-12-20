@@ -25,7 +25,7 @@ const PROOF = [
 export default function AboutPage() {
   const reduce = useReducedMotion();
   return (
-    <PageShell title="About" description="Klovah is a full-stack team building brands, websites, software and data systems for businesses ready to move with clarity.">
+    <PageShell>
       <section className="about-hero">
         <div className="about-hero-bg" aria-hidden="true" />
         <div className="about-hero-content">

@@ -4,7 +4,7 @@ import { SITE } from '../data/site';
 // Legal copy requires professional legal review before production
 export default function TermsPage() {
   return (
-    <PageShell title="Terms of Service" description="Klovah terms of service.">
+    <PageShell>
       <article className="legal-page">
         <header className="legal-header">
           <span className="legal-meta">TERMS OF SERVICE</span>

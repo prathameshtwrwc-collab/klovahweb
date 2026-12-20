@@ -1,6 +1,11 @@
 export const SITE = {
   name: 'KLOVAH',
+  url: 'https://www.klovah.in',
   tagline: 'Ideas, Made Real.',
+  // Keep in sync with the static tags in index.html
+  seoTitle: 'Custom Software, App, Web, ERP & CRM Development | Klovah',
+  seoSuffix: 'Klovah — Custom Software & App Development',
+  seoDescription: 'Klovah builds custom software, mobile apps, websites, complex web apps, ERP, CRM, SaaS and PaaS for every kind of business. Call +91 89995 90422.',
   description: 'Klovah builds brands, websites, software, ecommerce, data systems and AI-powered business solutions.',
   email: 'klovahindia@gmail.com',
   phone: '+91 89995 90422',
@@ -8,7 +13,7 @@ export const SITE = {
   location: 'India',
   reach: 'Working Worldwide',
   social: {
-    instagram: 'https://instagram.com',
+    instagram: 'https://instagram.com/klovah.in',
     linkedin: 'https://linkedin.com',
   },
   // Legal copy requires professional legal review before production

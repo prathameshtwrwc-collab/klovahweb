@@ -1,14 +1,14 @@
 # Component Architecture (actual source)
 
 > SPA note: despite brief references to "App Router", this repo is a Vite SPA.
-> Routing is `HashRouter` in `src/App.tsx`. There are no server components —
+> Routing is `BrowserRouter` in `src/App.tsx`. There are no server components —
 > everything is client-side React.
 
 ## Dependency flow
 
 ```text
 src/main.tsx (StrictMode → App)
-└── src/App.tsx (HashRouter → AppRoutes → Routes)
+└── src/App.tsx (BrowserRouter → AppRoutes → Routes)
     ├── src/pages/HomePage.tsx
     │   └── src/components/home/* (8 locked sections)
     │       └── src/components/navigation/MainHeader.tsx (homepage header+menu)

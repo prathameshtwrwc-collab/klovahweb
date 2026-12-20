@@ -68,7 +68,7 @@ polished digital products. Homepage Section 1 renders it as `IDEAS,` (Anton) +
 
 ## Current build stage
 
-- App shell, routing (`HashRouter`), shared header/footer/menu, all 12 routes +
+- App shell, routing (`BrowserRouter`), shared header/footer/menu, all 12 routes +
   3 redirects + 404: **implemented**.
 - Typed data layer (`src/data/*`): **implemented**.
 - Contact validation + `mailto:` fallback: **implemented**.
@@ -83,7 +83,7 @@ must remain stable during replacement (see `ASSET_MANIFEST.md`).
 
 ## Constraints & decisions (locked)
 
-- Single-file Vite build (`dist/index.html`); `HashRouter` so no server rewrites.
+- Inlined Vite build, one HTML file per route; clean URLs via `vercel.json`.
 - Google Fonts via CSS `@import` with `display=swap`.
 - **Native scrolling only** — no Lenis/smooth-scroll libs (none installed).
 - Performance and immediate scroll response outrank excessive motion.

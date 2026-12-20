@@ -9,7 +9,7 @@ export default function CaseDetailPage() {
   const next = getNextCase(cs.slug);
 
   return (
-    <PageShell title={cs.title} description={cs.summary}>
+    <PageShell>
       {/* HERO */}
       <section className="cd-hero" style={{ background: cs.accent }}>
         <div

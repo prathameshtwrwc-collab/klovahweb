@@ -1,7 +1,7 @@
 # Routes & Content
 
-Router: `HashRouter` in `src/App.tsx` (hash URLs like `/#/works` — required for the
-single-file build). Shared chrome: `SiteHeader` (non-home routes), `PageShell`
+Router: `BrowserRouter` in `src/App.tsx` (real URLs like `/works`).
+ Shared chrome: `SiteHeader` (non-home routes), `PageShell`
 (title/meta + `SiteFooter`). Homepage keeps its own hero header + Section 8 footer.
 
 Redirects (in `App.tsx`): `/work` → `/works`, `/about-us` → `/about`,
@@ -107,3 +107,14 @@ Redirects (in `App.tsx`): `/work` → `/works`, `/about-us` → `/about`,
   `BACK HOME` (/) + `VIEW WORK` (/works); settling paper pieces; footer hidden.
 
 Phone `+91 89995 90422` (`tel:+918999590422`, from `src/data/site.ts`) also appears in the homepage final footer, global footer and mobile menu.
+
+## SEO, routing and service pages
+
+- `BrowserRouter` with real addresses; old `/#/page` links are rewritten in `src/main.tsx`.
+- Service pages: `/services/:slug` (`src/pages/ServicePage.tsx`, content in `src/data/services.ts`),
+  linked from Capabilities and the global footer.
+- Titles and descriptions: `src/data/seo.ts`, applied by `src/utils/useSeo.ts`.
+- `vite.config.ts` (`seoPages`) writes one HTML file per route, plus `404.html`, `sitemap.xml`
+  and `robots.txt`. Canonical host is `https://www.klovah.in` (`SITE.url`).
+- `vercel.json` enables clean URLs and redirects `/work`, `/about-us`, `/services`.
+- Homepage tags and JSON-LD are static in `index.html`; keep them in step with `SITE` in `src/data/site.ts`.

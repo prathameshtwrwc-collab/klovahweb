@@ -9,8 +9,8 @@ internal routes for works, cases, capabilities, process, about, contact, privacy
 and a branded 404 page.
 
 > Stack note: the original brief asked for Next.js App Router. The actual implementation
-> in this repository is **React + Vite + React Router (HashRouter)** emitting a single
-> `dist/index.html` via `vite-plugin-singlefile`. All docs below describe the real code.
+> in this repository is **React + Vite + React Router (BrowserRouter)** emitting static
+> HTML per route via `vite-plugin-singlefile`. All docs below describe the real code.
 
 ## Stack
 
@@ -19,7 +19,7 @@ and a branded 404 page.
 | Framework | React 19.2.6 + React DOM 19.2.6 |
 | Build | Vite 7.3.2 + `@vitejs/plugin-react` 5.1.1 |
 | Styling | Tailwind CSS 4.1.17 via `@tailwindcss/vite` 4.1.17 |
-| Routing | `react-router-dom` 7.18.3 (`HashRouter`) |
+| Routing | `react-router-dom` 7.18.3 (`BrowserRouter`) |
 | Motion | `framer-motion` 13.2.0 |
 | Utils | `clsx` 2.1.1, `tailwind-merge` 3.4.0 |
 | Language | TypeScript 5.9.3 (strict, `noUnusedLocals`, `noUnusedParameters`) |
@@ -82,8 +82,8 @@ Never commit real secrets or any `.env` file.
 | `/work` → `/works`, `/about-us` → `/about`, `/services` → `/capabilities` | Permanent in-app redirects |
 | unknown path | Branded 404 (`BACK HOME`, `VIEW WORK`) |
 
-Because the app uses `HashRouter`, URLs look like `/#/works`. This keeps every route
-working from the single-file `dist/index.html` with no server rewrites.
+Service pages live at `/services/:slug`. The build writes one HTML file per route
+(see `vite.config.ts`), served with clean URLs on Vercel (`vercel.json`).
 
 ## Assets
 
@@ -133,8 +133,8 @@ values and must be replaced with verified data before production (marked in code
 
 ## Deployment notes
 
-- `npm run build` produces a single self-contained `dist/index.html`.
-- Serve `dist/` as static files on any static host (no SSR, no server rewrites needed
-  thanks to `HashRouter`).
+- `npm run build` writes one self-contained HTML file per route, `404.html`,
+  `sitemap.xml` and `robots.txt` into `dist/`.
+- Deployed on Vercel; `vercel.json` provides clean URLs and redirects.
 - Preview locally first with `npm run preview`.
 - Do not reference OG images or remote textures that do not exist.

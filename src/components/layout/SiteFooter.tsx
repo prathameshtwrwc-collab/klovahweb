@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { FOOTER_NAV } from '../../data/navigation';
 import { SITE } from '../../data/site';
+import { SERVICES } from '../../data/services';
 
 export default function SiteFooter() {
   return (
@@ -29,6 +30,16 @@ export default function SiteFooter() {
           </div>
         </div>
       </div>
+
+      <div className="sf-divider" aria-hidden="true" />
+
+      <nav className="sf-nav" aria-label="Services">
+        {SERVICES.map(s => (
+          <Link key={s.slug} to={`/services/${s.slug}`} className="sf-nav-link sf-service-link">
+            {s.name.toUpperCase()}
+          </Link>
+        ))}
+      </nav>
 
       <div className="sf-divider" aria-hidden="true" />
 

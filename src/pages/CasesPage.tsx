@@ -8,7 +8,7 @@ const E: any = [0.22, 1, 0.36, 1];
 export default function CasesPage() {
   const reduce = useReducedMotion();
   return (
-    <PageShell title="Cases" description="Outcome-driven case studies — proof in practice from Klovah.">
+    <PageShell>
       <section className="cases-hero">
         <div className="cases-hero-bg" aria-hidden="true" />
         <div className="cases-hero-content">

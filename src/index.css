@@ -6020,6 +6020,17 @@ html { scroll-behavior: auto; }
 .cap-cta { display: inline-flex; align-items: center; gap: 14px; background: #0b0a09; color: #f7f0e5; padding: 16px 32px; font-family: var(--font-inter); font-size: 15px; font-weight: 600; text-decoration: none; text-transform: uppercase; transition: background 250ms; }
 .cap-cta:hover { background: #f32616; }
 
+/* Service pages */
+.svc-title .cap-title-anton { font-size: clamp(44px, 7vw, 108px); line-height: 1.02; }
+.svc-overview { font-family: var(--font-inter); font-size: 17px; line-height: 1.6; max-width: 720px; margin: 0 0 48px; }
+.svc-list { list-style: none; margin: 0 0 48px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); column-gap: 24px; }
+.svc-list li { font-family: var(--font-inter); font-size: 15px; border-top: 1px solid rgba(11, 10, 9, 0.28); padding: 14px 0; }
+.svc-list a { display: block; color: #0b0a09; font-weight: 600; text-decoration: none; padding: 12px 0; margin: -12px 0; }
+.svc-list a:hover { text-decoration: underline; }
+.svc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; }
+.svc-call { font-family: var(--font-inter); font-size: 15px; font-weight: 600; color: #0b0a09; padding: 14px 0; }
+.sf-service-link { font-size: 12px; }
+
 /* Process */
 .proc-hero { color: #fff1d7; }
 .proc-steps { padding: clamp(48px, 6vh, 72px) clamp(32px, 3.4vw, 58px); background: #f7f0e5; }

@@ -48,7 +48,7 @@ export default function ContactPage() {
   };
 
   return (
-    <PageShell title="Contact" description="Tell us what you are building, improving or trying to understand.">
+    <PageShell>
       <section className="contact-hero">
         <div className="contact-hero-bg" aria-hidden="true" />
         <div className="contact-hero-content">

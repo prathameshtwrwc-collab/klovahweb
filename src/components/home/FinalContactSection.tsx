@@ -62,8 +62,8 @@ export default function FinalContactSection() {
           className="final-contact-footer-links"
           aria-label="Social and contact links"
         >
-          <a href="#">INSTAGRAM</a>
-          <a href="#">LINKEDIN</a>
+          <a href={SITE.social.instagram} target="_blank" rel="noreferrer">INSTAGRAM</a>
+          <a href={SITE.social.linkedin} target="_blank" rel="noreferrer">LINKEDIN</a>
           <a href={`mailto:${SITE.email}`}>EMAIL</a>
           <a href={SITE.phoneHref} aria-label={`Call ${SITE.phone}`}>{SITE.phone}</a>
         </nav>

@@ -16,7 +16,7 @@ const PRINCIPLES = ['VISIBLE PROGRESS', 'SMALLER DECISIONS', 'SHARED OWNERSHIP']
 export default function ProcessPage() {
   const reduce = useReducedMotion();
   return (
-    <PageShell title="Process" description="No black box. No big reveal. You see the work. You shape the work.">
+    <PageShell>
       <section className="proc-hero">
         <div className="proc-hero-bg" aria-hidden="true" />
         <div className="proc-hero-content">

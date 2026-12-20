@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
 import PageShell from '../components/layout/PageShell';
 import { CAPABILITY_GROUPS, TECH_STACK, ENGAGEMENT_MODELS } from '../data/capabilities';
+import { SERVICES } from '../data/services';
 
 const E: any = [0.22, 1, 0.36, 1];
 
@@ -11,7 +12,7 @@ export default function CapabilitiesPage() {
   const reduce = useReducedMotion();
 
   return (
-    <PageShell title="Capabilities" description="From the first business question to the product people finally use.">
+    <PageShell>
       <section className="cap-hero">
         <div className="cap-hero-bg" aria-hidden="true" />
         <div className="cap-hero-content">
@@ -63,6 +64,15 @@ export default function CapabilitiesPage() {
           );
         })}
       </section>
+
+      <nav className="cap-models" aria-label="Services">
+        <h2 className="cap-models-heading">SERVICES</h2>
+        <ul className="svc-list">
+          {SERVICES.map(s => (
+            <li key={s.slug}><Link to={`/services/${s.slug}`}>{s.name}</Link></li>
+          ))}
+        </ul>
+      </nav>
 
       <section className="cap-tech-rail" aria-label="Technology stack">
         <div className="cap-tech-track">

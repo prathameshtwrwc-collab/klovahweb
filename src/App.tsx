@@ -1,10 +1,11 @@
-import { HashRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import SiteHeader from './components/layout/SiteHeader';
 
 import HomePage from './pages/HomePage';
 import WorksPage from './pages/WorksPage';
 import CasesPage from './pages/CasesPage';
 import CaseDetailPage from './pages/CaseDetailPage';
+import ServicePage from './pages/ServicePage';
 import CapabilitiesPage from './pages/CapabilitiesPage';
 import ProcessPage from './pages/ProcessPage';
 import AboutPage from './pages/AboutPage';
@@ -26,6 +27,7 @@ function AppRoutes() {
           <Route path="/cases" element={<CasesPage />} />
           <Route path="/cases/:slug" element={<CaseDetailPage />} />
           <Route path="/capabilities" element={<CapabilitiesPage />} />
+          <Route path="/services/:slug" element={<ServicePage />} />
           <Route path="/process" element={<ProcessPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
@@ -43,8 +45,8 @@ function AppRoutes() {
 
 export default function App() {
   return (
-    <HashRouter>
+    <BrowserRouter>
       <AppRoutes />
-    </HashRouter>
+    </BrowserRouter>
   );
 }

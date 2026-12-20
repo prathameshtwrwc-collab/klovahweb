@@ -14,7 +14,7 @@ export default function WorksPage() {
   const filtered = filter === 'All' ? WORKS : WORKS.filter(w => w.tags.includes(filter));
 
   return (
-    <PageShell title="Works" description="Selected work by Klovah — brand, software and data systems built to create measurable movement.">
+    <PageShell>
       {/* HERO */}
       <section className="works-hero">
         <div className="works-hero-bg" aria-hidden="true" />

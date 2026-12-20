@@ -40,13 +40,13 @@ future keys have a home. Never commit secrets.
 npm run dev        # develop — default http://localhost:5173
 ```
 
-Verify every route (note the `#` — `HashRouter`):
+Verify every route:
 
 ```text
-/#/  /#/works  /#/cases  /#/cases/commerce-growth
-/#/cases/operations-intelligence  /#/cases/launch-system
-/#/capabilities  /#/process  /#/about  /#/contact
-/#/privacy  /#/terms  /#/work  /#/about-us  /#/services  /#/does-not-exist
+/  /works  /cases  /cases/commerce-growth
+/cases/operations-intelligence  /cases/launch-system
+/capabilities  /process  /about  /contact
+/privacy  /terms  /work  /about-us  /services  /does-not-exist
 ```
 
 ## 5. Add final assets

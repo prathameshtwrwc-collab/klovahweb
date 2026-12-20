@@ -3,7 +3,7 @@ import PageShell from '../components/layout/PageShell';
 
 export default function NotFoundPage() {
   return (
-    <PageShell title="404 — Page Not Found" noFooter>
+    <PageShell noFooter>
       <section className="not-found-page">
         <div className="nf-art" aria-hidden="true">
           <div className="nf-piece nf-piece-1" />
