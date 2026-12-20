@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import MainHeader from '../navigation/MainHeader';
 import HeroArtworkPlaceholder from './HeroArtworkPlaceholder';
 
@@ -71,8 +72,8 @@ export default function HeroSection() {
           </p>
         </div>
 
-        <a
-          href="#contact"
+        <Link
+          to="/contact"
           className="primary-cta pointer-events-auto flex items-center justify-center bg-[#EB351F] text-white font-inter font-bold uppercase hover:bg-[#12100F] transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#12100F]"
           style={{
             width: 'clamp(260px, 15.7vw, 300px)',
@@ -92,10 +93,10 @@ export default function HeroSection() {
           }}
         >
           MAKE SOMETHING
-        </a>
+        </Link>
 
-        <a
-          href="#work"
+        <Link
+          to="/works"
           className="view-work-link group pointer-events-auto relative inline-flex items-center gap-1.5 font-inter uppercase text-[#12100F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EB351F]"
           style={{
             marginTop: '40px',
@@ -123,7 +124,7 @@ export default function HeroSection() {
           >
             ↗
           </span>
-        </a>
+        </Link>
       </div>
     </section>
   );
