@@ -38,6 +38,7 @@ export default function SiteFooter() {
           <a href={SITE.social.instagram} target="_blank" rel="noreferrer">INSTAGRAM</a>
           <a href={SITE.social.linkedin} target="_blank" rel="noreferrer">LINKEDIN</a>
           <a href={`mailto:${SITE.email}`}>EMAIL</a>
+          <a href={SITE.phoneHref} aria-label={`Call ${SITE.phone}`}>{SITE.phone}</a>
         </div>
       </div>
 

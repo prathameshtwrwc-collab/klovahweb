@@ -5344,6 +5344,8 @@ html { scroll-behavior: auto; }
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px 12px;
     width: 100%;
     margin: 18px 0 0;
   }
@@ -6129,6 +6131,7 @@ html { scroll-behavior: auto; }
 .contact-direct-heading { font-family: var(--font-inter); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; margin: 0 0 14px; opacity: 0.5; }
 .contact-direct-email { font-family: var(--font-inter); font-size: clamp(18px, 1.5vw, 24px); font-weight: 500; color: #0b0a09; text-decoration: none; display: block; margin-bottom: 28px; }
 .contact-direct-email:hover { text-decoration: underline; }
+.contact-direct-email--stacked { margin-bottom: 10px; }
 .contact-direct-location { font-family: var(--font-inter); font-size: 15px; line-height: 1.4; margin: 0; }
 
 /* Legal pages */

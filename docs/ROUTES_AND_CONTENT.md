@@ -16,7 +16,7 @@ Redirects (in `App.tsx`): `/work` → `/works`, `/about-us` → `/about`,
   → `EVERYTHING CONNECTS.` → collaboration (`CLOSE COLLABORATION. NO BLACK BOX.`)
   → social proof → final contact (`WHAT SHOULD WE MAKE NEXT?`).
 - CTAs: `MAKE SOMETHING` → `#contact` (in-page), `VIEW WORK` → `#work`,
-  `START A CONVERSATION ↗` → `mailto:hello@klovah.com`.
+  `START A CONVERSATION ↗` → `mailto:klovahindia@gmail.com`.
 - Components: `src/components/home/*` (8 sections + 5 placeholders),
   `src/components/navigation/MainHeader.tsx`. Data: inline copy.
 - Assets: CSS doorway/gallery/wheel/envelope sets (replaceable layers).
@@ -92,9 +92,9 @@ Redirects (in `App.tsx`): `/work` → `/works`, `/about-us` → `/about`,
 - Glass form: NAME / WORK EMAIL / COMPANY OR BRAND / WHAT DO YOU NEED? (8 options)
   / PROJECT SUMMARY / BUDGET (6) / TIMELINE (5) → `SEND PROJECT BRIEF ↗`.
   Behavior: inline errors + `aria-describedby`, focus-first-invalid, values
-  preserved; on valid submit opens `mailto:hello@klovah.com` with encoded brief
+  preserved; on valid submit opens `mailto:klovahindia@gmail.com` with encoded brief
   and shows "Your email app should open…". No fake success. Endpoint TODO in code.
-- Direct panel: `PREFER EMAIL? hello@klovah.com / BASED IN INDIA. WORKING WORLDWIDE.`
+- Direct panel: `PREFER EMAIL OR A CALL? klovahindia@gmail.com / +91 89995 90422 / BASED IN INDIA. WORKING WORLDWIDE.`
 
 ## `/privacy`, `/terms` — Legal placeholders
 
@@ -105,3 +105,5 @@ Redirects (in `App.tsx`): `/work` → `/works`, `/about-us` → `/about`,
 
 - `404 / THIS IDEA WENT SOMEWHERE ELSE.` + `Let's get you back…` +
   `BACK HOME` (/) + `VIEW WORK` (/works); settling paper pieces; footer hidden.
+
+Phone `+91 89995 90422` (`tel:+918999590422`, from `src/data/site.ts`) also appears in the homepage final footer, global footer and mobile menu.

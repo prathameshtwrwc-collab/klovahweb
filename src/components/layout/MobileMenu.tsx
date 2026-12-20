@@ -66,6 +66,7 @@ export default function MobileMenu({ onClose }: Props) {
 
       <div className="mm-footer">
         <a href={`mailto:${SITE.email}`} className="mm-email">{SITE.email}</a>
+        <a href={SITE.phoneHref} className="mm-email" aria-label={`Call ${SITE.phone}`}>{SITE.phone}</a>
         <div className="mm-social">
           <a href={SITE.social.instagram} target="_blank" rel="noreferrer">INSTAGRAM</a>
           <a href={SITE.social.linkedin} target="_blank" rel="noreferrer">LINKEDIN</a>

@@ -1,4 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
+import { SITE } from '../../data/site';
+
 export default function FinalContactSection() {
   return (
     <section
@@ -44,7 +46,7 @@ export default function FinalContactSection() {
           Tell us the idea. We’ll help make it real.
         </p>
 
-        <a className="final-contact-cta" href="mailto:hello@klovah.com">
+        <a className="final-contact-cta" href={`mailto:${SITE.email}`}>
           <span>START A CONVERSATION</span>
           <span aria-hidden="true">↗</span>
         </a>
@@ -62,7 +64,8 @@ export default function FinalContactSection() {
         >
           <a href="#">INSTAGRAM</a>
           <a href="#">LINKEDIN</a>
-          <a href="mailto:hello@klovah.com">EMAIL</a>
+          <a href={`mailto:${SITE.email}`}>EMAIL</a>
+          <a href={SITE.phoneHref} aria-label={`Call ${SITE.phone}`}>{SITE.phone}</a>
         </nav>
       </footer>
     </section>

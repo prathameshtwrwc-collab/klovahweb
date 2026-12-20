@@ -2,7 +2,9 @@ export const SITE = {
   name: 'KLOVAH',
   tagline: 'Ideas, Made Real.',
   description: 'Klovah builds brands, websites, software, ecommerce, data systems and AI-powered business solutions.',
-  email: 'hello@klovah.com',
+  email: 'klovahindia@gmail.com',
+  phone: '+91 89995 90422',
+  phoneHref: 'tel:+918999590422',
   location: 'India',
   reach: 'Working Worldwide',
   social: {

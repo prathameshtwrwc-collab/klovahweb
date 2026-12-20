@@ -122,8 +122,9 @@ export default function ContactPage() {
         </div>
 
         <div className="contact-direct">
-          <h2 className="contact-direct-heading">PREFER EMAIL?</h2>
-          <a href={`mailto:${SITE.email}`} className="contact-direct-email">{SITE.email}</a>
+          <h2 className="contact-direct-heading">PREFER EMAIL OR A CALL?</h2>
+          <a href={`mailto:${SITE.email}`} className="contact-direct-email contact-direct-email--stacked">{SITE.email}</a>
+          <a href={SITE.phoneHref} className="contact-direct-email" aria-label={`Call ${SITE.phone}`}>{SITE.phone}</a>
           <p className="contact-direct-location">BASED IN INDIA.<br />WORKING WORLDWIDE.</p>
         </div>
       </section>
