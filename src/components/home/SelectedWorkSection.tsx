@@ -9,6 +9,7 @@ import {
   useTransform,
 } from 'framer-motion';
 import GalleryRoomPlaceholder from './GalleryRoomPlaceholder';
+import { Link } from 'react-router-dom';
 
 const EASE: any = [0.22, 1, 0.36, 1];
 
@@ -27,7 +28,7 @@ const caseStudies: Case[] = [
     title: 'Commerce Growth',
     metric: '2.4×',
     result: 'SALES',
-    href: '#commerce-growth',
+    href: '/cases/commerce-growth',
     panelKey: 'commerce',
   },
   {
@@ -35,7 +36,7 @@ const caseStudies: Case[] = [
     title: 'Healthcare Platform',
     metric: '61%',
     result: 'FASTER',
-    href: '#healthcare-platform',
+    href: '/cases/operations-intelligence',
     panelKey: 'healthcare',
   },
   {
@@ -43,12 +44,14 @@ const caseStudies: Case[] = [
     title: 'Industrial Intelligence',
     metric: 'LIVE IN',
     result: '12 WEEKS',
-    href: '#industrial-intelligence',
+    href: '/cases/launch-system',
     panelKey: 'industrial',
   },
 ];
 
 /* ---------- Placeholder collage for each hanging panel ---------- */
+const MotionLink = motion.create(Link);
+
 function PanelCollage({ variant }: { variant: Case['panelKey'] }) {
   if (variant === 'commerce') {
     return (
@@ -233,8 +236,8 @@ export default function SelectedWorkSection() {
         </motion.div>
 
         {/* See the cases link — underline only under the text */}
-        <motion.a
-          href="#case-studies"
+        <MotionLink
+          to="/cases"
           className="see-cases-link"
           initial={{ opacity: 0, y: 12 }}
           animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
@@ -242,16 +245,16 @@ export default function SelectedWorkSection() {
         >
           <span className="see-cases-text">SEE THE CASES</span>
           <span className="see-cases-arrow" aria-hidden="true">→</span>
-        </motion.a>
+        </MotionLink>
       </div>
 
       {/* ------- Mobile compact meta row ------- */}
       <div className="mobile-meta-row">
         <span className="mobile-outcomes-label">SELECTED OUTCOMES</span>
-        <a href="#case-studies" className="mobile-cases-link">
+        <Link to="/cases" className="mobile-cases-link">
           <span className="mcl-text">SEE THE CASES</span>
           <span className="mcl-arrow" aria-hidden="true">→</span>
-        </a>
+        </Link>
       </div>
 
       {/* ------- Desktop hanging panels ------- */}
@@ -269,8 +272,8 @@ export default function SelectedWorkSection() {
             }}
           >
             <ParallaxPanel intensity={1 - i * 0.15} reduce={reduce}>
-              <a
-                href={c.href}
+              <Link
+                to={c.href}
                 className="panel-link"
                 aria-label={`View ${c.title} case study`}
               >
@@ -281,7 +284,7 @@ export default function SelectedWorkSection() {
                   <span />
                   <span />
                 </span>
-              </a>
+              </Link>
             </ParallaxPanel>
 
             {/* Outcome numbers */}
@@ -324,9 +327,9 @@ export default function SelectedWorkSection() {
           role="list"
         >
           {caseStudies.map((c) => (
-            <a
+            <Link
               key={c.id}
-              href={c.href}
+              to={c.href}
               className={`mobile-case-card mobile-case-card-${c.panelKey}`}
               role="listitem"
               aria-label={`View ${c.title} case study`}
@@ -347,7 +350,7 @@ export default function SelectedWorkSection() {
                 <span className="outcome-metric">{c.metric}</span>
                 <span className="outcome-result">{c.result}</span>
               </div>
-            </a>
+            </Link>
           ))}
         </div>
         <div className="mobile-gallery-index" aria-hidden="true">

@@ -1,15 +1,18 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 
+import { Link } from 'react-router-dom';
 import BrandLogo from '../layout/BrandLogo';
 
 const EASE: any = [0.22, 1, 0.36, 1];
 
 const navLinks = [
-  { name: 'Work', href: '#work' },
-  { name: 'Capabilities', href: '#capabilities' },
-  { name: 'About', href: '#about' },
+  { name: 'Work', href: '/works' },
+  { name: 'Capabilities', href: '/capabilities' },
+  { name: 'About', href: '/about' },
 ];
+
+const MotionLink = motion.create(Link);
 
 const MainHeader = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -95,14 +98,14 @@ const MainHeader = () => {
         <nav className="navigation hidden md:flex items-center gap-0 z-[110]">
           {navLinks.map((link, index) => (
             <React.Fragment key={link.name}>
-              <a
-                href={link.href}
+              <Link
+                to={link.href}
                 className="group relative font-inter text-[#12100F] px-4 py-2 transition-opacity duration-300 hover:opacity-60"
                 style={{ fontSize: '18px', fontWeight: 500 }}
               >
                 {link.name}
                 <span className="absolute bottom-1 left-4 right-4 h-[1px] bg-[#12100F] scale-x-0 origin-left transition-transform duration-300 ease-out group-hover:scale-x-100" />
-              </a>
+              </Link>
               {index < navLinks.length - 1 && (
                 <div className="w-[1px] h-4 bg-[#12100F]/20" />
               )}
@@ -163,9 +166,9 @@ const MainHeader = () => {
             {/* Navigation links */}
             <nav className="mobile-menu-nav" aria-label="Mobile">
               {navLinks.map((link, i) => (
-                <motion.a
+                <MotionLink
                   key={link.name}
-                  href={link.href}
+                  to={link.href}
                   onClick={closeMenu}
                   initial={reduce ? { opacity: 0 } : { opacity: 0, y: 16 }}
                   animate={reduce ? { opacity: 1 } : { opacity: 1, y: 0 }}
@@ -177,7 +180,7 @@ const MainHeader = () => {
                 >
                   <span>{link.name.toUpperCase()}</span>
                   <span aria-hidden="true" className="mobile-menu-arrow">↗</span>
-                </motion.a>
+                </MotionLink>
               ))}
             </nav>
 
