@@ -38,3 +38,8 @@ lazy + `async` below; **never bake text/logos into rasters**; keep safe zones.
    the image conveys information).
 4. Confirm desktop + 360px: no layout shift, no text covered, no overflow.
 5. Flip the row above to `COMPLETE`, run `npx tsc --noEmit` + `npm run build`.
+
+## Brand
+
+- `public/images/klovah-logo.png`: transparent, trimmed wordmark (900×135), source `logo/final_klovah_thin_logo_4k.png`; used by `BrandLogo.tsx`.
+- `public/favicon*`, `apple-touch-icon.png`, `android-chrome-*`, `site.webmanifest`: copied from `favicon_io/`.

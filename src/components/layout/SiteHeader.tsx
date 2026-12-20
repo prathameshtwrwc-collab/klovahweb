@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { MAIN_NAV } from '../../data/navigation';
+import BrandLogo from './BrandLogo';
 import MobileMenu from './MobileMenu';
 
 export default function SiteHeader() {
@@ -39,7 +40,7 @@ export default function SiteHeader() {
         transition={{ duration: reduce ? 0 : 0.45, ease: [0.22, 1, 0.36, 1] }}
       >
         <div className="header-inner">
-          <Link to="/" className="header-logo" aria-label="Klovah Home">KLOVAH</Link>
+          <Link to="/" className="header-logo" aria-label="Klovah Home"><BrandLogo /></Link>
 
           <nav className="header-nav-desktop" aria-label="Main navigation">
             {MAIN_NAV.map(item => (

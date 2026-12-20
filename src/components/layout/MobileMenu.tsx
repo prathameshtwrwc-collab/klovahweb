@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
 import { MOBILE_NAV } from '../../data/navigation';
+import BrandLogo from './BrandLogo';
 import { SITE } from '../../data/site';
 
 const EASE = [0.22, 1, 0.36, 1] as any;
@@ -37,7 +38,7 @@ export default function MobileMenu({ onClose }: Props) {
       aria-label="Navigation menu"
     >
       <div className="mm-header">
-        <span className="mm-logo">KLOVAH</span>
+        <span className="mm-logo"><BrandLogo /></span>
         <button
           ref={closeRef}
           className="mm-close"

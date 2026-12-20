@@ -1,6 +1,8 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 
+import BrandLogo from '../layout/BrandLogo';
+
 const EASE: any = [0.22, 1, 0.36, 1];
 
 const navLinks = [
@@ -83,15 +85,10 @@ const MainHeader = () => {
         {/* Logo */}
         <a
           href="/"
-          className="logo font-inter uppercase text-[#12100F] z-[110]"
-          style={{
-            fontSize: '30px',
-            fontWeight: 800,
-            lineHeight: 1,
-            letterSpacing: '0.035em',
-          }}
+          className="logo z-[110]"
+          aria-label="Klovah Home"
         >
-          KLOVAH
+          <BrandLogo />
         </a>
 
         {/* Desktop Navigation */}
@@ -148,7 +145,7 @@ const MainHeader = () => {
           >
             {/* Menu header */}
             <div className="mobile-menu-header">
-              <span className="mobile-menu-logo">KLOVAH</span>
+              <span className="mobile-menu-logo"><BrandLogo /></span>
             </div>
 
             {/* Close button — independently positioned upper right */}

@@ -5633,7 +5633,8 @@ html { scroll-behavior: auto; }
   text-transform: uppercase;
   letter-spacing: 0.01em;
 }
-.sf-social { display: flex; gap: clamp(24px, 3vw, 48px); }
+.sf-social { display: flex; flex-wrap: wrap; gap: 14px clamp(24px, 3vw, 48px); }
+.sf-social a { white-space: nowrap; }
 .sf-social a {
   font-family: var(--font-inter);
   font-size: 13px;
@@ -6249,4 +6250,19 @@ html { scroll-behavior: auto; }
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+}
+
+/* Brand logo (public/images/klovah-logo.png), sized per placement */
+.brand-logo { display: block; width: auto; height: 20px; max-width: none; user-select: none; }
+.header-logo { display: inline-flex; align-items: center; min-height: 44px; }
+/* Padding grows the touch target without moving the homepage logo */
+.logo { display: inline-block; padding-block: 12px; margin-block: -12px; }
+.logo .brand-logo { height: 28px; }
+.mobile-menu-logo, .mm-logo { display: inline-block; }
+.sf-logo { display: block; }
+.sf-logo .brand-logo { width: clamp(240px, 28vw, 380px); height: auto; }
+@media (max-width: 767px) {
+  .brand-logo { height: 18px; }
+  .logo .brand-logo { height: 20px; }
+  .sf-logo .brand-logo { height: auto; }
 }

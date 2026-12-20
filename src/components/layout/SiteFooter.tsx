@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { FOOTER_NAV } from '../../data/navigation';
+import BrandLogo from './BrandLogo';
 import { SITE } from '../../data/site';
 import { SERVICES } from '../../data/services';
 
@@ -7,7 +8,7 @@ export default function SiteFooter() {
   return (
     <footer className="site-footer-global">
       <div className="sf-top">
-        <Link to="/" className="sf-logo">KLOVAH</Link>
+        <Link to="/" className="sf-logo" aria-label="Klovah Home"><BrandLogo /></Link>
         <span className="sf-tagline">IDEAS, MADE REAL.</span>
       </div>
 
